@@ -57,7 +57,7 @@
     "@aws-sdk/lib-storage": "^3.840.0",
     "electron-root-path": "^1.1.0",
     "electron-squirrel-startup": "^1.0.1",
-    "js-yaml": "^4.1.0",
+    "js-yaml": "^4.3.3",
     "jszip": "^3.10.1"
   }
 }
