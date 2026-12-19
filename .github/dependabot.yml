@@ -1,0 +1,15 @@
+version: 2
+updates:
+  # Electron bundles Chromium. Keep it, its tooling and the other runtime
+  # dependencies of the desktop app current.
+  - package-ecosystem: "npm"
+    directory: "/cloud-starter-kit-app"
+    schedule:
+      interval: "weekly"
+    groups:
+      electron:
+        patterns:
+          - "electron"
+          - "@electron-forge/*"
+          - "electron-builder"
+    open-pull-requests-limit: 10
